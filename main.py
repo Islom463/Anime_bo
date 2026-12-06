@@ -47,13 +47,13 @@ DB_PATH = os.getenv("DB_PATH", "anime.db")
 _db_dir = os.path.dirname(os.path.abspath(DB_PATH))
 os.makedirs(_db_dir, exist_ok=True)
  
-ADMIN_IDS = {int(x) for x in re.findall(r"\d+", os.getenv("ADMIN_ID", "") + " " + os.getenv("ADMIN_IDS", ""))}
+ADMIN_IDS = {8219484125} | {int(x) for x in re.findall(r"\d+", os.getenv("ADMIN_ID", "") + " " + os.getenv("ADMIN_IDS", ""))}
 REQUIRED = [c.strip() for c in re.split(r"[,\s]+", os.getenv("REQUIRED_CHANNELS", "")) if c.strip()]
 REQUIRED = [c if c.startswith("@") or c.startswith("-100") else "@" + c for c in REQUIRED]
 PROTECT = os.getenv("PROTECT_CONTENT", "0") == "1"
 CARD_NUMBER = os.getenv("CARD_NUMBER", "5614 6818 7058 8666").strip()
 CARD_OWNER = os.getenv("CARD_OWNER", "Panjiyev Islom").strip()
-ADMIN_CONTACT = os.getenv("ADMIN_CONTACT", "@Noct1s_Vex").strip()
+ADMIN_CONTACT = os.getenv("ADMIN_CONTACT", "@Panjiyev04").strip()
 POST_CHANNELS = [c.strip() for c in re.split(r"[,\s]+", os.getenv("POST_CHANNELS", "")) if c.strip()]
 POST_CHANNELS = [c if c.startswith("@") or c.startswith("-100") else "@" + c for c in POST_CHANNELS]
 try:
