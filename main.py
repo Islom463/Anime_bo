@@ -53,7 +53,7 @@ REQUIRED = [c if c.startswith("@") or c.startswith("-100") else "@" + c for c in
 PROTECT = os.getenv("PROTECT_CONTENT", "0") == "1"
 CARD_NUMBER = os.getenv("CARD_NUMBER", "5614 6818 7058 8666").strip()
 CARD_OWNER = os.getenv("CARD_OWNER", "Panjiyev Islom").strip()
-ADMIN_CONTACT = os.getenv("ADMIN_CONTACT", "@Panjiyev04").strip()
+ADMIN_CONTACT = os.getenv("ADMIN_CONTACT", "@Noct1s_Vex").strip()
 POST_CHANNELS = [c.strip() for c in re.split(r"[,\s]+", os.getenv("POST_CHANNELS", "")) if c.strip()]
 POST_CHANNELS = [c if c.startswith("@") or c.startswith("-100") else "@" + c for c in POST_CHANNELS]
 try:
